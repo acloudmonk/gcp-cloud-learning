@@ -27,4 +27,6 @@ After each week, record what you built, how you verified it, one thing you learn
 
 ## After the roadmap
 
-For an engineering path, repeat the capstone without a guide and try a guided Google Kubernetes Engine lab. If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
+- Repeat the capstone without a guide to practice the deployment and cleanup workflow.
+- [Module 09 — Deploy a workload on GKE Autopilot](../labs/09-gke-autopilot/README.md) extends the container work from the capstone. Create a cluster, deploy a sample web app, inspect its Pod and Service, and clean up.
+- If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
