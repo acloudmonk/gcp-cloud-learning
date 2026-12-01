@@ -1,0 +1,26 @@
+{
+  "displayName": "__POLICY_NAME__",
+  "combiner": "OR",
+  "enabled": true,
+  "notificationChannels": [],
+  "conditions": [
+    {
+      "displayName": "At least one synthetic batch failure",
+      "conditionThreshold": {
+        "filter": "metric.type=\"logging.googleapis.com/user/__METRIC_ID__\" AND resource.type=\"global\"",
+        "aggregations": [
+          {
+            "alignmentPeriod": "900s",
+            "perSeriesAligner": "ALIGN_SUM"
+          }
+        ],
+        "comparison": "COMPARISON_GT",
+        "thresholdValue": 0,
+        "duration": "0s",
+        "trigger": {
+          "count": 1
+        }
+      }
+    }
+  ]
+}
