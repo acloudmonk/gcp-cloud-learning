@@ -33,4 +33,5 @@ After each week, record what you built, how you verified it, one thing you learn
 - [Module 11 — Query PostgreSQL on Cloud SQL](../labs/11-cloud-sql/README.md) covers a managed relational database, a proxy connection, SQL constraints, and cleanup.
 - [Module 12 — Rotate a secret in Secret Manager](../labs/12-secret-manager/README.md) covers secret-level IAM, testing a replacement version, switching an alias, and retiring the old version.
 - [Module 13 — Schedule a Cloud Run job](../labs/13-scheduled-cloud-run-job/README.md) covers a container that runs to completion, an authenticated Scheduler trigger, and execution logs.
+- [Module 14 — Turn batch failure logs into an alert](../labs/14-monitoring-alerts/README.md) covers a log-based counter, a metric threshold, and incident verification.
 - If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
