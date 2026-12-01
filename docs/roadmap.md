@@ -16,7 +16,7 @@ Find the official guides and introductory videos for each week in the [learning 
 | --- | --- | --- |
 | 1 | Cloud basics, projects, regions, zones, APIs, Cloud Shell, and billing | Run [Lab 01](../labs/01-cloud-shell/README.md). Explain the difference between a project ID, region, and zone. |
 | 2 | IAM principals, roles, permissions, and service accounts | Run [Lab 02](../labs/02-iam/README.md). Give a lab identity read access to one bucket, verify that a write is denied, and remove the lab resources. |
-| 3 | VPCs, subnets, firewall rules, and Compute Engine | In a guided lab, create a custom VPC, subnet, and VM. Inspect the VM’s internal IP and applicable firewall rules. Delete the VM, associated disk if retained, and the lab network resources. |
+| 3 | VPCs, subnets, firewall rules, and Compute Engine | Run [Lab 03](../labs/03-vpc-compute/README.md). Create a custom VPC, subnet, and VM. Inspect the VM’s internal IP and effective firewall rules, then delete the lab resources. |
 | 4 | Cloud Storage and BigQuery | Upload and retrieve a synthetic file from a private bucket. Use BigQuery Sandbox to query a public dataset and inspect bytes processed. Remove the objects, bucket, and any tables or datasets you created. |
 | 5 | Containers, Cloud Run, and Artifact Registry | Deploy a small authenticated HTTP service. Verify it responds with an authorized identity and inspect its request logs. Delete the service and any lab-created images or repositories. |
 | 6 | Pub/Sub, Cloud Logging, and Cloud Monitoring | Create a topic and subscription, publish and receive a synthetic message, and inspect a metric or log. Delete the subscription, topic, and any lab-created alerts. |
