@@ -19,7 +19,7 @@ Find the official guides and introductory videos for each week in the [learning 
 | 3 | VPCs, subnets, firewall rules, and Compute Engine | Run [Lab 03](../labs/03-vpc-compute/README.md). Create a custom VPC, subnet, and VM. Inspect the VM’s internal IP and effective firewall rules, then delete the lab resources. |
 | 4 | Cloud Storage and BigQuery | Run [Lab 04](../labs/04-storage-bigquery/README.md). Upload and retrieve a synthetic file, query a public table in BigQuery Sandbox, inspect bytes processed, and delete the lab bucket and object. |
 | 5 | Containers, Cloud Run, and Artifact Registry | Run [Lab 05](../labs/05-cloud-run/README.md). Build an image, deploy an authenticated HTTP service, test access, inspect request logs, and delete the lab resources. |
-| 6 | Pub/Sub, Cloud Logging, and Cloud Monitoring | Create a topic and subscription, publish and receive a synthetic message, and inspect a metric or log. Delete the subscription, topic, and any lab-created alerts. |
+| 6 | Pub/Sub, Cloud Logging, and Cloud Monitoring | Run [Lab 06](../labs/06-pubsub-observability/README.md). Publish and acknowledge a synthetic message, inspect the publish metric and a topic-creation audit log, then delete the subscription and topic. |
 | 7 | Terraform and repeatable infrastructure | Declare a small resource such as a private bucket. Format and validate the configuration, review the plan, apply it, verify the result, and destroy what you created. Keep state and saved plans local and private. |
 | 8 | Deploying and operating a small service | Build the [Cloud Run capstone](../projects/cloud-run-service/README.md). Demonstrate deployment, access control, troubleshooting, and cleanup. |
 
