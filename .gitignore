@@ -38,6 +38,7 @@ override.tf.json
 # Keep .terraform.lock.hcl and sanitized *.tfvars.example files trackable.
 
 # Logs, local lab output, and editor/OS files
+__pycache__/
 *.log
 crash.*
 lab-output/
