@@ -28,8 +28,9 @@ jobs:
             --publish 127.0.0.1::9090 capstone-ci)"
           trap 'rm -f -- "$response_file"; docker stop "$container" >/dev/null' EXIT
           endpoint="http://$(docker port "$container" 9090/tcp)"
-          curl --fail --silent --show-error --retry 5 --retry-connrefused \
-            --max-time 5 "${endpoint}/health" | jq -e '.status == "ok"'
+          curl --fail --silent --show-error --retry 5 --retry-all-errors --retry-delay 1 \
+            --max-time 5 --output "$response_file" "${endpoint}/health"
+          jq -e '.status == "ok"' "$response_file"
           status="$(curl --silent --show-error --max-time 5 --output "$response_file" \
             --write-out '%{http_code}' "${endpoint}/missing")"
           test "$status" = 404
