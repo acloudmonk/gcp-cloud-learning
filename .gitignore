@@ -9,6 +9,7 @@
 .config/gcloud/
 .gcloud/
 application_default_credentials.json
+gha-creds-*.json
 *credentials*.json
 client_secret*.json
 *service-account*.json
