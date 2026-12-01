@@ -10,6 +10,8 @@
 .gcloud/
 application_default_credentials.json
 gha-creds-*.json
+.pgpass
+pgpass.conf
 *credentials*.json
 client_secret*.json
 *service-account*.json
