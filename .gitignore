@@ -1,0 +1,47 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.envrc
+.local/
+
+# Google Cloud CLI state and credential files
+.config/gcloud/
+.gcloud/
+application_default_credentials.json
+*credentials*.json
+client_secret*.json
+*service-account*.json
+*service_account*.json
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Terraform working files, state, plans, and private variable values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+tfplan
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# Keep .terraform.lock.hcl and sanitized *.tfvars.example files trackable.
+
+# Logs, local lab output, and editor/OS files
+*.log
+crash.*
+lab-output/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
