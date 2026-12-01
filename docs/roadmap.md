@@ -20,7 +20,7 @@ Find the official guides and introductory videos for each week in the [learning 
 | 4 | Cloud Storage and BigQuery | Run [Lab 04](../labs/04-storage-bigquery/README.md). Upload and retrieve a synthetic file, query a public table in BigQuery Sandbox, inspect bytes processed, and delete the lab bucket and object. |
 | 5 | Containers, Cloud Run, and Artifact Registry | Run [Lab 05](../labs/05-cloud-run/README.md). Build an image, deploy an authenticated HTTP service, test access, inspect request logs, and delete the lab resources. |
 | 6 | Pub/Sub, Cloud Logging, and Cloud Monitoring | Run [Lab 06](../labs/06-pubsub-observability/README.md). Publish and acknowledge a synthetic message, inspect the publish metric and a topic-creation audit log, then delete the subscription and topic. |
-| 7 | Terraform and repeatable infrastructure | Declare a small resource such as a private bucket. Format and validate the configuration, review the plan, apply it, verify the result, and destroy what you created. Keep state and saved plans local and private. |
+| 7 | Terraform and repeatable infrastructure | Run [Lab 07](../labs/07-terraform/README.md). Format and validate the configuration, review and apply a plan for a private bucket, verify the result, and destroy the bucket. Keep state and saved plans local and private. |
 | 8 | Deploying and operating a small service | Build the [Cloud Run capstone](../projects/cloud-run-service/README.md). Demonstrate deployment, access control, troubleshooting, and cleanup. |
 
 After each week, record what you built, how you verified it, one thing you learned, and what you cleaned up. Use placeholders in commands, logs, and diagrams you save to Git.
