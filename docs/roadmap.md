@@ -14,7 +14,7 @@ Find the official guides and introductory videos for each week in the [learning 
 
 | Week | Learn | Practice and verify |
 | --- | --- | --- |
-| 1 | Cloud basics, projects, regions, zones, APIs, Cloud Shell, and billing | Inspect your account and project in Cloud Shell. Explain the difference between a project ID, region, and zone. |
+| 1 | Cloud basics, projects, regions, zones, APIs, Cloud Shell, and billing | Run [Lab 01](../labs/01-cloud-shell/README.md). Explain the difference between a project ID, region, and zone. |
 | 2 | IAM principals, roles, permissions, and service accounts | In a guided lab or your learning project, give a lab identity read access to one resource. Verify it can read the resource, verify a write is denied, and remove the lab binding. |
 | 3 | VPCs, subnets, firewall rules, and Compute Engine | In a guided lab, create a custom VPC, subnet, and VM. Inspect the VM’s internal IP and applicable firewall rules. Delete the VM, associated disk if retained, and the lab network resources. |
 | 4 | Cloud Storage and BigQuery | Upload and retrieve a synthetic file from a private bucket. Use BigQuery Sandbox to query a public dataset and inspect bytes processed. Remove the objects, bucket, and any tables or datasets you created. |
