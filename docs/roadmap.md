@@ -35,4 +35,5 @@ After each week, record what you built, how you verified it, one thing you learn
 - [Module 13 — Schedule a Cloud Run job](../labs/13-scheduled-cloud-run-job/README.md) covers a container that runs to completion, an authenticated Scheduler trigger, and execution logs.
 - [Module 14 — Turn batch failure logs into an alert](../labs/14-monitoring-alerts/README.md) covers a log-based counter, a metric threshold, and incident verification.
 - [Module 15 — Measure Cloud Run availability with an SLO](../labs/15-cloud-run-slo/README.md) covers a request-based availability target and how failed requests consume the error budget.
+- [Module 16 — Roll back a Cloud Run canary](../labs/16-cloud-run-canary/README.md) covers tagged revision testing, a gradual traffic split, and rollback after a controlled server error.
 - If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
