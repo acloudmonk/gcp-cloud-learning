@@ -1,0 +1,14 @@
+{
+  "rule": [
+    {
+      "action": {
+        "type": "Delete"
+      },
+      "condition": {
+        "isLive": false,
+        "daysSinceNoncurrentTime": 7,
+        "numNewerVersions": 2
+      }
+    }
+  ]
+}
