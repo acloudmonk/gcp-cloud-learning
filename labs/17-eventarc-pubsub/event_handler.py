@@ -31,9 +31,12 @@ class EventHandler(BaseHTTPRequestHandler):
             self.send_error(HTTPStatus.BAD_REQUEST, "Missing Pub/Sub message")
             return
 
-        print(json.dumps({"event": "pubsub_received", "message_id": message_id}), flush=True)
-        self.send_response(HTTPStatus.NO_CONTENT)
+        self.send_response(self.process_event(message_id))
         self.end_headers()
+
+    def process_event(self, message_id):
+        print(json.dumps({"event": "pubsub_received", "message_id": message_id}), flush=True)
+        return HTTPStatus.NO_CONTENT
 
 
 if __name__ == "__main__":
