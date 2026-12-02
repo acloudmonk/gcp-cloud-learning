@@ -42,4 +42,5 @@ After each week, record what you built, how you verified it, one thing you learn
 - [Module 20 — Orchestrate a Cloud Run job with Workflows](../labs/20-workflows-cloud-run-job/README.md) covers waiting for a batch execution, checking its result, and diagnosing a controlled failure.
 - [Module 21 — Queue authenticated HTTP tasks for Cloud Run](../labs/21-cloud-tasks/README.md) covers delayed dispatch, OIDC authentication, bounded retries, and delivery logs.
 - [Module 22 — Recover an overwritten Cloud Storage object](../labs/22-storage-versioning/README.md) covers live and noncurrent generations, guarded writes, and lifecycle rules for older versions.
+- [Module 23 — Compare BigQuery scans with partition pruning](../labs/23-bigquery-partition-pruning/README.md) covers daily partitions, dry-run byte estimates, and required partition filters.
 - If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
