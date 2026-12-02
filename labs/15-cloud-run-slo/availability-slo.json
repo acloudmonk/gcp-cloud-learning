@@ -1,0 +1,13 @@
+{
+  "displayName": "Lab availability 99% over 1 day",
+  "goal": 0.99,
+  "rollingPeriod": "86400s",
+  "serviceLevelIndicator": {
+    "requestBased": {
+      "goodTotalRatio": {
+        "goodServiceFilter": "metric.type=\"run.googleapis.com/request_count\" AND resource.type=\"cloud_run_revision\" AND resource.label.\"project_id\"=\"__PROJECT_ID__\" AND resource.label.\"location\"=\"__REGION__\" AND resource.label.\"service_name\"=\"__SERVICE__\" AND metric.label.\"response_code_class\"=\"2xx\"",
+        "totalServiceFilter": "metric.type=\"run.googleapis.com/request_count\" AND resource.type=\"cloud_run_revision\" AND resource.label.\"project_id\"=\"__PROJECT_ID__\" AND resource.label.\"location\"=\"__REGION__\" AND resource.label.\"service_name\"=\"__SERVICE__\" AND (metric.label.\"response_code_class\"=\"2xx\" OR metric.label.\"response_code_class\"=\"5xx\")"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+*
+!projects/
+projects/*
+!projects/cloud-run-service/
+projects/cloud-run-service/*
+!projects/cloud-run-service/app.py
+!labs/
+labs/*
+!labs/15-cloud-run-slo/
+labs/15-cloud-run-slo/*
+!labs/15-cloud-run-slo/slo_app.py
