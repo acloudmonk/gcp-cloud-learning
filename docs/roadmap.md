@@ -37,4 +37,5 @@ After each week, record what you built, how you verified it, one thing you learn
 - [Module 15 — Measure Cloud Run availability with an SLO](../labs/15-cloud-run-slo/README.md) covers a request-based availability target and how failed requests consume the error budget.
 - [Module 16 — Roll back a Cloud Run canary](../labs/16-cloud-run-canary/README.md) covers tagged revision testing, a gradual traffic split, and rollback after a controlled server error.
 - [Module 17 — Deliver Pub/Sub events to Cloud Run with Eventarc](../labs/17-eventarc-pubsub/README.md) covers authenticated push delivery, CloudEvents, and matching a delivery to its published message.
+- [Module 18 — Route failed Pub/Sub messages to a dead-letter topic](../labs/18-pubsub-dead-letter/README.md) covers negative acknowledgments, delivery attempts, scoped service-agent IAM, and inspecting a forwarded message.
 - If you want the Associate Cloud Engineer credential, compare your skills with the official exam guide. Google recommends six or more months of hands-on Google Cloud experience. [Associate Cloud Engineer certification](https://cloud.google.com/learn/certification/cloud-engineer)
