@@ -1,0 +1,20 @@
+main:
+  steps:
+    - define_target:
+        assign:
+          - project: ${sys.get_env("GOOGLE_CLOUD_PROJECT_ID")}
+          - region: ${sys.get_env("JOB_REGION")}
+          - job: ${sys.get_env("JOB_NAME")}
+          - job_resource: ${"namespaces/" + project + "/jobs/" + job}
+    - run_job:
+        call: googleapis.run.v1.namespaces.jobs.run
+        args:
+          name: ${job_resource}
+          location: ${region}
+          body: {}
+          connector_params:
+            timeout: 300
+    - report_completion:
+        return:
+          job: ${job_resource}
+          status: succeeded
