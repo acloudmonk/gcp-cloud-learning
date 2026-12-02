@@ -1,0 +1,10 @@
+*
+!labs/
+labs/*
+!labs/17-eventarc-pubsub/
+labs/17-eventarc-pubsub/*
+!labs/17-eventarc-pubsub/event_handler.py
+!labs/19-firestore-idempotency/
+labs/19-firestore-idempotency/*
+!labs/19-firestore-idempotency/requirements.txt
+!labs/19-firestore-idempotency/idempotent_handler.py
