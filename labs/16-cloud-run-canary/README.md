@@ -50,7 +50,7 @@ docker push "$CANARY_IMAGE"
 
 ## 2. Deploy stable and preview the candidate
 
-Create the lab runtime account and give your user permission to attach it. The app needs no Google Cloud API permissions. Deploy the stable revision with authentication required and grant yourself Invoker on the service.
+Create the lab runtime account and give your user permission to attach it. The app needs no Google Cloud API permissions. Deploy the stable revision with authentication required and grant yourself Invoker on the service. Set a maximum of one instance per revision so both revisions have capacity during the split. [Cloud Run scaling limits](https://docs.cloud.google.com/run/docs/configuring/max-instances)
 
 ```bash
 gcloud iam service-accounts create "$RUNTIME_ACCOUNT" --project="$PROJECT_ID"
@@ -58,7 +58,7 @@ gcloud iam service-accounts add-iam-policy-binding "$RUNTIME_EMAIL" \
   --member="user:${LEARNER_EMAIL}" --role='roles/iam.serviceAccountUser' --project="$PROJECT_ID"
 gcloud run deploy "$SERVICE" --image="$STABLE_IMAGE" --service-account="$RUNTIME_EMAIL" \
   --revision-suffix=stable --tag=stable --no-allow-unauthenticated \
-  --min=0 --max=1 --region="$REGION" --project="$PROJECT_ID"
+  --min=0 --max-instances=1 --region="$REGION" --project="$PROJECT_ID"
 gcloud run services add-iam-policy-binding "$SERVICE" --member="user:${LEARNER_EMAIL}" \
   --role='roles/run.invoker' --region="$REGION" --project="$PROJECT_ID"
 ```
@@ -67,7 +67,8 @@ Deploy the candidate with `--no-traffic` and tag it `canary`. Check that stable 
 
 ```bash
 gcloud run deploy "$SERVICE" --image="$CANARY_IMAGE" --service-account="$RUNTIME_EMAIL" \
-  --revision-suffix=canary --tag=canary --no-traffic --region="$REGION" --project="$PROJECT_ID"
+  --revision-suffix=canary --tag=canary --no-traffic --max-instances=1 \
+  --region="$REGION" --project="$PROJECT_ID"
 gcloud run services describe "$SERVICE" --region="$REGION" --project="$PROJECT_ID" \
   --format='yaml(status.traffic)'
 ```
