@@ -1,5 +1,7 @@
 # Module 08 — Authenticated Cloud Run capstone
 
+**Time** 60–90 minutes, including deployment, verification, and cleanup
+
 **Goal** Build a containerized JSON service, deploy it with Terraform, verify IAM access, diagnose an HTTP error in Cloud Logging, and remove the resources you created.
 
 ## Architecture

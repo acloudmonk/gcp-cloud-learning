@@ -1,5 +1,7 @@
 # Module 19 — Process duplicate events safely with Firestore
 
+**Time** 45–65 minutes for the full lab, or 15–25 minutes for the local emulator exercise
+
 **Goal** Replay the same CloudEvent sequentially and concurrently and verify that each distinct event increments a counter exactly once.
 
 This lab extends the [Module 17 receiver](../17-eventarc-pubsub/README.md). It hashes the CloudEvent’s `(source, id)` into a Firestore document ID. A transaction checks for the receipt, records a new receipt, and increments the counter together. A repeated event finds its receipt and returns `204` without another increment. A failed database operation returns `503` so the caller can retry. [Eventarc retry guidance](https://docs.cloud.google.com/eventarc/docs/retry-events) · [Firestore transactions](https://firebase.google.com/docs/firestore/manage-data/transactions)

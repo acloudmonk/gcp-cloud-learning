@@ -1,5 +1,7 @@
 # Module 15 — Measure Cloud Run availability with an SLO
 
+**Time** 40–60 minutes, including time for request metrics to appear
+
 **Goal** Set a 99% availability objective for a private lab service, send successful requests and controlled failures, and interpret the resulting error budget in Cloud Monitoring.
 
 The **service-level indicator** (SLI) is the fraction of eligible requests that return `2xx`. The **service-level objective** (SLO) is at least 99% over a rolling day. The **error budget** is the 1% of eligible requests that can fail over that period. For example, 1,000 eligible requests allow 10 failures. Five failures use half the budget. [Service monitoring concepts](https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring)
