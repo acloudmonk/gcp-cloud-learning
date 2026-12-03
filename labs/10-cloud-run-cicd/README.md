@@ -1,24 +1,30 @@
 # Module 10 — Verify and deploy Cloud Run with GitHub Actions
 
+**Time** 60–90 minutes, including repository setup and the first deployment
+
 **Goal** Check the capstone on a pull request, then run a manual deployment using short-lived Google Cloud credentials.
+
+## Before you begin
+
+- Fork the course repository to your GitHub account, or use a separate copy you administer. Open **Actions** in your copy and enable workflows if prompted. Check that its default branch is `main` and that both course workflow files are present. If you already cloned the course repository, use a separate checkout of your fork for this lab. [Fork and clone a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo) · [Enable Actions in a fork](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflows-in-forked-repositories)
+- Review the [Cloud Run lab](../05-cloud-run/README.md) and [capstone](../../projects/cloud-run-service/README.md). Use Cloud Shell with Bash, Docker, `gcloud`, and the GitHub CLI (`gh`). Sign in with `gh auth login` if needed. Use your own copy to set Actions variables and dispatch the deployment. [Run a workflow manually](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
 
 ## 1. Review a pull request check
 
-Open the **Checks** tab on a pull request targeting `main`. The [capstone check workflow](../../.github/workflows/cloud-run-ci.yml) builds and tests the container and validates the Terraform in Module 07 and the capstone. It uses read-only repository access and needs no Google Cloud setup. For a practice change, use your own feature branch and review the test output before merging.
+Open a practice pull request from a feature branch into `main` in your copy. Double-check the base repository when you open the PR and review the **Checks** tab before merging. The capstone check builds and tests the container and validates the Terraform in Module 07 and the capstone. It uses read-only repository access and needs no Google Cloud setup. [Capstone check workflow](../../.github/workflows/cloud-run-ci.yml)
 
 The [deployment workflow](../../.github/workflows/cloud-run-deploy.yml) runs on manual dispatch from `main`. It builds the same capstone source, pushes a uniquely tagged image to Artifact Registry, and updates a dedicated Cloud Run service. Use the lab service below so you can leave the capstone’s Terraform state and deployment independent.
 
 ## 2. Prepare a dedicated deployment target
 
-- Review the [Cloud Run lab](../05-cloud-run/README.md) and [capstone](../../projects/cloud-run-service/README.md). Use Cloud Shell with Bash, Docker, `gcloud`, and the GitHub CLI (`gh`). Sign in to `gh` with `gh auth login` if needed. Use a GitHub account that can manage Actions variables and dispatch workflows in the repository.
-- After the deployment workflow is merged into `main`, open that branch in Cloud Shell. Use a dedicated, billing-enabled Google Cloud learning project where you can manage Cloud Run, Artifact Registry, service accounts, and Workload Identity Federation. Review [billing and cleanup](../../docs/roadmap.md#before-provisioning-resources). Project and resource identifiers can appear in public Actions logs, so use lab identifiers suitable for sharing. [Cloud Run pricing](https://cloud.google.com/run/pricing) · [Artifact Registry pricing](https://cloud.google.com/artifact-registry/pricing)
+In Cloud Shell, use the `main` branch of your copy. Use a dedicated, billing-enabled Google Cloud learning project where you can manage Cloud Run, Artifact Registry, service accounts, and Workload Identity Federation. Project and resource identifiers can appear in public Actions logs, so use lab identifiers suitable for sharing. [Billing and cleanup](../../docs/roadmap.md#before-provisioning-resources) · [Cloud Run pricing](https://cloud.google.com/run/pricing) · [Artifact Registry pricing](https://cloud.google.com/artifact-registry/pricing)
 
-From the repository root, replace `YOUR_LEARNING_PROJECT_ID` and run this block once. Confirm the project and identities. If you use a fork, set `GITHUB_REPO` to that repository and use `main` as its default branch.
+From the repository root, replace both placeholders and run this block once. Set `GITHUB_REPO` to the GitHub owner and repository name of your copy, such as `YOUR_GITHUB_USERNAME/gcp-cloud-learning`.
 
 ```bash
 PROJECT_ID='YOUR_LEARNING_PROJECT_ID'
 REGION='us-central1'
-GITHUB_REPO='acloudmonk/gcp-cloud-learning'
+GITHUB_REPO='YOUR_GITHUB_USERNAME/gcp-cloud-learning'
 LAB_SUFFIX="$(date +%s)-${RANDOM}"
 SERVICE="lab10-run-${LAB_SUFFIX}"
 REPOSITORY="lab10-images-${LAB_SUFFIX}"
@@ -37,9 +43,11 @@ REPO_ID="$(gh api "repos/$GITHUB_REPO" --jq '.id')"
 OWNER_ID="$(gh api "repos/$GITHUB_REPO" --jq '.owner.id')"
 printf 'Cloud project: %s\nCloud account: %s\nGitHub repository: %s\n' \
   "$PROJECT_ID" "$LEARNER_EMAIL" "$GITHUB_REPO"
+gh repo view "$GITHUB_REPO" --json nameWithOwner,defaultBranchRef,viewerPermission \
+  --jq '{repository: .nameWithOwner, defaultBranch: .defaultBranchRef.name, permission: .viewerPermission}'
 ```
 
-Run the following blocks one at a time. Resolve errors before proceeding. Keep the same values if you resume the lab.
+Confirm that the cloud project and account are for the lab, and that GitHub reports your intended repository, `main`, and `ADMIN` permission. Resolve any errors before provisioning. Run the following blocks one at a time and keep the same values if you resume.
 
 ```bash
 gcloud services enable run.googleapis.com artifactregistry.googleapis.com iam.googleapis.com \
