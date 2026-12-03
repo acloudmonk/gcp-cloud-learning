@@ -102,3 +102,7 @@ rm -- "$SAMPLE_FILE"
 In the lab project, verify that the bucket and service account are gone from the **Cloud Storage** and **Service Accounts** pages. The enabled APIs can remain available for later labs in this learning project.
 
 In your notes, identify the principal, role, and resource in each binding. Record how the successful read and denied write demonstrated least privilege. Replace your real email, project ID, service account email, and bucket name with placeholders.
+
+## Next lab
+
+Continue to [Lab 03 — Build a VPC and inspect a Compute Engine VM](../03-vpc-compute/README.md).

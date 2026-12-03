@@ -11,7 +11,7 @@ Plan on four to six hours per week. Spend roughly one quarter of the time readin
 
 ## Weekly plan
 
-Find the official guides and introductory videos for each week in the [learning resources](resources.md).
+Follow Weeks 1–8 in order. Start each week with the matching official guides and introductory videos, then run the lab and check the result before cleaning up. [Learning resources](resources.md)
 
 | Week | Learn | Practice and verify |
 | --- | --- | --- |
@@ -26,9 +26,19 @@ Find the official guides and introductory videos for each week in the [learning 
 
 After each week, record what you built, how you verified it, one thing you learned, and what you cleaned up. Use placeholders in commands, logs, and diagrams you save to Git.
 
+## Core course complete
+
+You’ve completed the core course when you can check each item.
+
+- [ ] I completed Labs 01–07 in order, verified each result, and confirmed cleanup for the resources I created.
+- [ ] I built the capstone container and deployed the Cloud Run service with Terraform.
+- [ ] I confirmed that the unauthenticated request was denied and the authenticated `/health` request returned `200`.
+- [ ] I reproduced the intentional `404` on `/missing` and located the failed request in Cloud Logging.
+- [ ] I confirmed the Terraform state was empty and the capstone service, runtime account, and image repository were gone.
+
 ## Optional labs after the capstone
 
-Week 8 completes the core course. Pick the optional labs that fit your goals and review the preparation listed for each one. Find the official guides and videos by module number in the [learning resources](resources.md).
+Pick the optional labs that fit your goals and review the preparation listed for each one. Find the official guides and videos by module number in the [learning resources](resources.md).
 
 ### Deploy and operate services
 

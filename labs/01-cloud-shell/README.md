@@ -30,3 +30,7 @@ gcloud projects describe YOUR_TRAINING_PROJECT_ID --format='value(projectId)'
 ## Cleanup
 
 Close Cloud Shell. These commands created no Google Cloud resources to delete. If you used a temporary training environment, end the lab on the training platform.
+
+## Next lab
+
+Before provisioning resources, review the [project and billing guidance](../../docs/roadmap.md#before-provisioning-resources). Then start [Lab 02 — Grant and verify least-privilege access](../02-iam/README.md).
