@@ -82,3 +82,7 @@ gcloud pubsub topics delete "$TOPIC" --project="$PROJECT_ID"
 Confirm both are gone from **Pub/Sub**. The chart and audit entry can remain visible as historical data.
 
 In your notes, explain what you learned from the pulled message, the publish-request metric, and the `CreateTopic` audit entry. Use placeholders for project IDs, resource names, and account details.
+
+## Next lab
+
+Continue to [Lab 07 — Manage a private bucket with Terraform](../07-terraform/README.md).

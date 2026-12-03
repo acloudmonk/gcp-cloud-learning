@@ -93,3 +93,7 @@ rm -- lab07.tfplan terraform.tfvars
 ```
 
 In your notes, explain what the configuration, plan, and state each contain. Use placeholders for your project and bucket name.
+
+## Next lab
+
+Return to the repository root in Cloud Shell, then start the [Week 8 Cloud Run capstone](../../projects/cloud-run-service/README.md).

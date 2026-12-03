@@ -97,3 +97,7 @@ gcloud compute networks delete "$VPC" --project="$PROJECT_ID"
 Confirm the VM and its boot disk are gone in **Compute Engine**, and the VPC, subnet, and rule are gone in **VPC network** and **Firewall**. If a lab-created disk remains, delete it by its exact name and zone. The Compute Engine API can stay enabled for later labs.
 
 In your notes, explain why the VM’s zone had to belong to the same region as the subnet, and which two fields restricted the ICMP rule. Use placeholders for your account, project ID, resource names, and IP addresses.
+
+## Next lab
+
+Continue to [Lab 04 — Store an object and query public data](../04-storage-bigquery/README.md).

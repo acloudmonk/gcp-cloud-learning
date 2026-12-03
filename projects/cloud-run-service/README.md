@@ -139,3 +139,7 @@ docker image rm "$IMAGE"
 Verify the Terraform state list is empty and confirm the service, runtime account, and repository are gone in the Console. After confirming cleanup, remove `infra/capstone.tfplan` and `infra/terraform.tfvars` locally if they exist. Review billing for the learning project.
 
 For your capstone notes, record the architecture, the HTTP results, how you diagnosed the `404`, and how you confirmed cleanup. Replace your actual project ID, email, resource names, and URLs with placeholders.
+
+## Finish the core course
+
+Confirm your results with the [core course checklist](../../docs/roadmap.md#core-course-complete). The roadmap also lists optional labs you can pick by topic.

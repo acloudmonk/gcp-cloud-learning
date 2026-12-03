@@ -4,10 +4,10 @@ A hands-on path from cloud fundamentals to deploying, operating, and cleaning up
 
 ## Start here
 
-1. Open the [eight-week roadmap](docs/roadmap.md) and skim the [learning resources](docs/resources.md) for Week 1.
-2. Set up Cloud Shell below, then run [Lab 01](labs/01-cloud-shell/README.md). The setup and lab create no Google Cloud resources.
-3. Before Week 2, review the [project and billing guidance](docs/roadmap.md#before-provisioning-resources). Read the [Git and security workflow](CONTRIBUTING.md) before saving lab output.
-4. Finish the core course with the Week 8 capstone. Then pick an [optional lab](docs/roadmap.md#optional-labs-after-the-capstone) that fits what you want to learn.
+1. [Set up Cloud Shell](#set-up-cloud-shell) and run [Lab 01](labs/01-cloud-shell/README.md). The setup and first lab create no Google Cloud resources.
+2. Before Week 2, review the [project and billing guidance](docs/roadmap.md#before-provisioning-resources). Read the [Git and security workflow](CONTRIBUTING.md) before saving lab output.
+3. Follow the [weekly plan](docs/roadmap.md#weekly-plan) and complete Labs 02–07 in order. Each week, use the matching [learning resources](docs/resources.md), run the lab, verify your results, and clean up.
+4. Finish the core course with the [Week 8 Cloud Run capstone](projects/cloud-run-service/README.md). Use the [core course checklist](docs/roadmap.md#core-course-complete) to confirm you’re done. Then choose any [optional lab](docs/roadmap.md#optional-labs-after-the-capstone) that fits your goals.
 
 ## Set up Cloud Shell
 

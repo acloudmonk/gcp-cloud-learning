@@ -87,3 +87,7 @@ rmdir -- "$WORK_DIR"
 Confirm the bucket is gone in **Cloud Storage**. The SQL query only reads a public table and creates no dataset or permanent table to delete.
 
 In your notes, explain the difference between a storage object and a BigQuery table, and record the estimate and actual bytes processed. Use placeholders for your project IDs and bucket name.
+
+## Next lab
+
+Continue to [Lab 05 — Deploy an authenticated Cloud Run service](../05-cloud-run/README.md).

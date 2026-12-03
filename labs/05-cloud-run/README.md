@@ -135,3 +135,7 @@ docker image rm "$IMAGE"
 Verify the service, repository, and service account are gone in the Console. Deleting the dedicated repository removes the pushed image. If the local test container is still running, stop it with `docker stop "$SERVICE"`. The enabled APIs and Docker credential helper can be reused in later labs.
 
 In your notes, explain how the runtime service account differs from the user invoking the service. Record the HTTP status codes you observed and use placeholders for the project, email, image path, and service URL.
+
+## Next lab
+
+Continue to [Lab 06 — Publish a message and observe Pub/Sub](../06-pubsub-observability/README.md).
